@@ -1,0 +1,13 @@
+workload,mode,avg_time_ns,avg_scanned_cells_per_query,index_bytes,n_correct_first100,n_queries,runs
+Regular,learned,1753273,897402,2006736,100,500,1
+Regular,lookup-only,5773494,4.08089e+06,2006736,100,500,1
+Extreme,learned,4107,960.556,2006736,100,500,1
+Extreme,lookup-only,4157,960.556,2006736,100,500,1
+Square s=16,learned,1761,256,2006736,100,500,1
+Square s=16,lookup-only,1927,256,2006736,100,500,1
+Square s=256,learned,52749,32636.9,2006736,100,500,1
+Square s=256,lookup-only,100822,65536,2006736,100,500,1
+Square s=1024,learned,243925,124125,2006736,100,500,1
+Square s=1024,lookup-only,1331003,1.04858e+06,2006736,100,500,1
+Square s=4096,learned,1014322,704512,2006736,100,500,1
+Square s=4096,lookup-only,25582446,1.67772e+07,2006736,100,500,1

@@ -1,0 +1,49 @@
+method,category,total,exact,tie_break,error
+Our Scheme,regular,3000,3000,0,0
+Our Scheme,extreme,3000,3000,0,0
+Our Scheme,small,3000,3000,0,0
+Our Scheme,boundary,600,600,0,0
+Our Scheme,strips,600,600,0,0
+Our Scheme,pow2,300,300,0,0
+Our Scheme,full,10,10,0,0
+Our Scheme,ALL,10510,10510,0,0
+Our Scheme+SNT,regular,3000,3000,0,0
+Our Scheme+SNT,extreme,3000,3000,0,0
+Our Scheme+SNT,small,3000,3000,0,0
+Our Scheme+SNT,boundary,600,600,0,0
+Our Scheme+SNT,strips,600,600,0,0
+Our Scheme+SNT,pow2,300,300,0,0
+Our Scheme+SNT,full,10,10,0,0
+Our Scheme+SNT,ALL,10510,10510,0,0
+Block Decomp,regular,3000,2948,52,0
+Block Decomp,extreme,3000,2941,59,0
+Block Decomp,small,3000,3000,0,0
+Block Decomp,boundary,600,567,33,0
+Block Decomp,strips,600,598,2,0
+Block Decomp,pow2,300,298,2,0
+Block Decomp,full,10,10,0,0
+Block Decomp,ALL,10510,10362,148,0
+2D Sparse Table,regular,3000,2922,78,0
+2D Sparse Table,extreme,3000,2937,63,0
+2D Sparse Table,small,3000,2902,98,0
+2D Sparse Table,boundary,600,600,0,0
+2D Sparse Table,strips,600,600,0,0
+2D Sparse Table,pow2,300,292,8,0
+2D Sparse Table,full,10,10,0,0
+2D Sparse Table,ALL,10510,10263,247,0
+BD+mini-ST,regular,3000,2940,60,0
+BD+mini-ST,extreme,3000,2922,78,0
+BD+mini-ST,small,3000,2993,7,0
+BD+mini-ST,boundary,600,561,39,0
+BD+mini-ST,strips,600,598,2,0
+BD+mini-ST,pow2,300,296,4,0
+BD+mini-ST,full,10,10,0,0
+BD+mini-ST,ALL,10510,10320,190,0
+2D SegTree,regular,3000,2781,219,0
+2D SegTree,extreme,3000,2497,503,0
+2D SegTree,small,3000,2361,639,0
+2D SegTree,boundary,600,547,53,0
+2D SegTree,strips,600,564,36,0
+2D SegTree,pow2,300,261,39,0
+2D SegTree,full,10,10,0,0
+2D SegTree,ALL,10510,9021,1489,0

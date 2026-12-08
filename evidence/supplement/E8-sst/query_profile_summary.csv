@@ -1,0 +1,3 @@
+workload,n_queries,n_correct,avg_time_ns,avg_n_squares,avg_n_learned,avg_poison_scans,avg_poison_cells,avg_residual_cells,avg_learned_cells,avg_fallback_cells,runs
+regular,500,500,1.65239e+06,242.198,40.574,214.19,867987,29414.3,308953,0,1
+extreme,500,500,4209.87,1,0,0,0,960.556,0,0,1

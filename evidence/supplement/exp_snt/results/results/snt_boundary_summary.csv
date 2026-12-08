@@ -1,0 +1,5 @@
+workload,n_queries,n_correct,calls_total,calls_avg,hits_total,hits_avg,boundary_total,boundary_avg,verify_total,verify_avg,oob_total,oob_avg,runs
+regular,500,500,1713,3.426,1230,2.46,191,0.382,292,0.584,0,0,1
+extreme,500,500,0,0,0,0,0,0,0,0,0,0,1
+boundary_strips,200,200,41,0.205,0,0,38,0.19,3,0.015,0,0,1
+narrow_edges,99,99,2050,20.7071,1596,16.1212,324,3.27273,130,1.31313,0,0,1

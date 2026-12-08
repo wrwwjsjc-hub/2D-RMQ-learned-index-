@@ -1,0 +1,19 @@
+exp,label,status,exit_code,wall_clock_s,notes
+E4,E4 φ证书修复验证 (SST),PASS,0,,before_viol=33799 after_viol=0 verify_errors=0
+E13,E13 面积/长宽比扫描,PASS,0,,files: sweep_area sweep_aspect png
+E5,E5 SNT 边界计数,PASS,0,,files: snt_boundary.csv snt_boundary_summary.csv (嵌套 results/results/)
+E5bSST,E5b 消融 SST (复用 E4 认证 f16),SKIP(done),,,
+E5b,E5b 消融 ALL,PASS,0,,ablation.csv × 7
+E6,E6 修正重跑 ALL,PASS,0,,benchmark_corrected × 10; SST verify_errors=0
+E1,E1 对抗矩阵,PASS,0,,files:adversarial_bench.csv ASSERT_grep=2
+E2,E2 分解计数公式,PASS,0,,decompose_count.csv: 5/30 行 Q/B 公式验证通过 (末两列 Q_okB_ok=1)
+E3pre,E3-pre verify SST,PASS,0,,files:verify_correctness.csv f32bin
+E3,E3 tie-break 审计,PASS,0,,files: tiebreak_audit.csv verify_correctness.csv mismatch_queries.csv
+E7,E7 漏斗打点,PASS,0,,files:instrument_summary.csv funnel.csv
+E8a,E8 覆盖率 (SST),PASS,0,,coverage.csv: yes
+E8b,E8 覆盖率 (grf 8192),PASS,0,,coverage.csv: yes
+E8c,E8 覆盖率 (grf 16384),PASS,0,,coverage.csv: yes
+E9,E9 lookup-only,PASS,0,,files:lookup_ratio.csv lookup_only.csv (嵌套 results/results/)
+E10,E10 θ 联合扫描,PASS,0,,theta CSVs × 6 theta_joint.png
+E11,E11 f16 量化误差,PASS,0,,quant_error.csv 34082 数据行
+E12,E12 C_nc 硬实例,PASS,0,,files:cnc_summary.csv cnc_bench.csv

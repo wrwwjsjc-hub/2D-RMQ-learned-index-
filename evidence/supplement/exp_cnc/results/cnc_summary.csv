@@ -1,0 +1,11 @@
+metric,value
+total_queries,500
+n_poison_hits,0
+poison_hit_ratio,0
+n_correct,500
+n_closed_form_ok,500
+avg_time_all_ns,205400
+avg_time_poison_ns,0
+avg_time_covered_ns,205400
+model_poison_cells,1
+model_poison_ratio,1.52588e-05

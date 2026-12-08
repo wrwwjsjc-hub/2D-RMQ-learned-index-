@@ -1,0 +1,3 @@
+query_id,r1,r2,c1,c2,route_gi,route_gj,route_rid,stored_phi,n_squares,n_poison_scans,n_poison_cells,n_learned_cells,answer_r,answer_c,answer_val,correct,avg_time_ns
+Q1_adversarial,1001,9193,999,9191,31,31,-1,-1,1,1,0,0,9191,1000,-99,1,6.64983e+07
+Q2_control_16x16,0,16,0,16,-1,-1,-1,-1,1,0,0,0,0,0,0,1,407.385

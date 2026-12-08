@@ -1,0 +1,13 @@
+method,query_type,avg_time_ns,index_bytes,n_queries,runs
+Our Scheme,Regular,1.49133e+07,1771298,10000,5
+Our Scheme+SNT,Regular,1.55257e+07,270206754,10000,5
+Block Decomp,Regular,2.0783e+06,524288,10000,5
+2D Sparse Table,Regular,242046,13244650904,10000,5
+BD+mini-ST,Regular,1.18263e+06,8775044,10000,5
+2D SegTree,Regular,3113.51,4294967296,10000,5
+Our Scheme,Extreme,5065.47,1771298,10000,5
+Our Scheme+SNT,Extreme,5015.58,270206754,10000,5
+Block Decomp,Extreme,3954.46,524288,10000,5
+2D Sparse Table,Extreme,4427.2,13244650904,10000,5
+BD+mini-ST,Extreme,3991.18,8775044,10000,5
+2D SegTree,Extreme,455.193,4294967296,10000,5
